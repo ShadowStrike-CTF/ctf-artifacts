@@ -102,3 +102,7 @@ Artifacts parsed using [Nika](https://github.com/ShadowStrike-CTF/Niki) — part
 ## Author
 
 GitHub: [ShadowStrike-CTF](https://github.com/ShadowStrike-CTF)
+
+---
+
+© 2026 ShadowStrike. All rights reserved. Aut Viam Inveniam Aut Faciam
