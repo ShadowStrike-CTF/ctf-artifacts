@@ -65,17 +65,15 @@ Each device folder contains parsed artifact outputs in CSV and/or JSON:
 
 | Competition | Year | Device | Image file | Notes |
 |---|---|---|---|---|
-| MVS | 2023 | iPhone | `00008101-0010541A1130001E_files_full-001.zip` | On Kingston E: |
-| MVS | 2024 | iPhone | `00008110-000925383620A01E_files_full.zip` | On Kingston E: |
-| MVS | 2025 | iPhone | `00008110-0008196A2299401E_files_full-001.zip` | On Kingston E: |
-| MVS | 2026 | iPhone 14 Plus | `iPhone14Plus.zip` | On Kingston E: |
+| MVS | 2023 | iPhone | `00008101-0010541A1130001E_files_full-001.zip` | — |
+| MVS | 2024 | iPhone | `00008110-000925383620A01E_files_full.zip` | — |
+| MVS | 2025 | iPhone | `00008110-0008196A2299401E_files_full-001.zip` | — |
+| MVS | 2026 | iPhone 14 Plus | `iPhone14Plus.zip` | — |
 | Cellebrite | 2023 | Abe | `CellebriteCTF23_Abe_.zip` | MD5: E6AACE42D05F400889BC9B9BE31CEB46 |
 | Cellebrite | 2023 | Felix | `CellebriteCTF23_Felix.zip` | MD5: 996A913B1301AB011CA7DD8CA93A9400 |
-| Cellebrite | 2024 | File1 | `Cellebrite_CTF_File1.zip` | On Kingston E: |
-| Cellebrite | 2024 | Otto | `CellebriteCTF24_Otto.zip` | On Kingston E: |
+| Cellebrite | 2024 | File1 | `Cellebrite_CTF_File1.zip` | — |
+| Cellebrite | 2024 | Otto | `CellebriteCTF24_Otto.zip` | — |
 | Cellebrite | 2025 | TBC | TBC | Downloading |
-
-All raw images stored on Kingston E: drive (`E:\CTF_Images\`). Zip password for Cellebrite: stored in Bitwarden.
 
 ---
 
@@ -84,12 +82,6 @@ All raw images stored on Kingston E: drive (`E:\CTF_Images\`). Zip password for 
 All timestamps normalised to **UTC** in format `YYYY-MM-DD HH:MM:SS.sss`.
 
 Apple epoch offset applied where required (+978307200 seconds from Unix epoch).
-
----
-
-## Parser
-
-Artifacts parsed using [Nika](https://github.com/ShadowStrike-CTF/Niki) — part of the [Strategos Suite](https://github.com/ShadowStrike-CTF/Strategos).
 
 ---
 
